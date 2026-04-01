@@ -1,0 +1,19 @@
+# Security: Hide private keys and large data
+.env
+advanced_rag/.env
+advanced_rag/chroma_db/
+chroma_db/
+__pycache__/
+advanced_rag/__pycache__/
+advanced_rag/parsers/__pycache__/
+advanced_rag/utils/__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+.db
+.sqlite3
+data/
+# But keep the data folder structure (optional)
+!data/.gitkeep
